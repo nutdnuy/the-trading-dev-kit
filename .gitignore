@@ -1,0 +1,17 @@
+# Private account overrides — never commit
+Risk.local.md
+*.local.md
+
+# Trade logs (contain personal financial data)
+logs/
+trades.log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
